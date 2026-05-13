@@ -14,3 +14,6 @@ Generate formatted console help reference texts. Primarily used by Fish programs
 
 # Discoverability
 Make your program visible by allowing users to discover it with the [topic](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics#adding-topics-to-your-repository): [<fish-helpText>](https://github.com/topics/fish-helpText)
+
+# Learn
+- [Arguments](./Arguments/Arguments.md)
