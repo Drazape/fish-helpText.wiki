@@ -13,7 +13,10 @@ Generate formatted console help reference texts. Primarily used by Fish programs
 - **Native Fish data structures**: Use of syntax and manual parsing is minimized with the use of Fish native data-structures
 
 # Discoverability
-Make your program visible by allowing users to discover it with the [topic](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics#adding-topics-to-your-repository): [<fish-helpText>](https://github.com/topics/fish-helpText)
+Make your program visible by allowing users to discover it with the [topic](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics#adding-topics-to-your-repository): [<fish-helpText>](https://github.com/topics/fish-helpText).
+It might be used as a [demonstration in the Readme](https://github.com/Drazape/fish-subAbbr#uses) if at least one of the 2 conditions are met:
+- It showcases a feature / usage that is not already demonstrated
+- It showcases a feature better / stands-out more than an existing demonstration
 
 # Learn
 - [Arguments](./Arguments/Arguments.md)
