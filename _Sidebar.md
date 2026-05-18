@@ -7,3 +7,4 @@
 - [Positionals](./Arguments/Individual/Switch/Switch: Positional.md)
 - [Switches][./Arguments/Individual/Switch/Switch: Switch.md]
 	- [*Positional*](./Arguments/Individual/Switches/Switch: Positional.md)
+	- [*Flag*](./Arguments/Individual/Switches/Switch: Flag.md)
