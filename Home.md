@@ -9,7 +9,7 @@ Generate formatted console help reference texts. Primarily used by Fish programs
 - **Adaptive spacing and column lengths**: Each of the columns are dynamically spaced and underlined depending on the lengths of the text input
 - **Multiple sorts of positional arguments supported**: Programs that take fixed or variable number of arguments — or even a mix of both — are all supported
 - **Automatically formatted description substrings**: The Positional Arguments mentioned are in descriptions are automatically italicized, while punchuation is slightly dimmed
-- **Clean [syntax](./syntax.md)**: It uses a very easy and readable syntax, and avoids it by using native data structures where possible
+- **Clean [syntax](Arguments)**: It uses a very easy and readable syntax, and avoids it by using native data structures where possible
 - **Native Fish data structures**: Use of syntax and manual parsing is minimized with the use of Fish native data-structures
 
 # Discoverability
@@ -17,6 +17,3 @@ Make your program visible by allowing users to discover it with the [topic](http
 It might be used as a [demonstration in the Readme](https://github.com/Drazape/fish-subAbbr#uses) if at least one of the 2 conditions are met:
 - It showcases a feature / usage that is not already demonstrated
 - It showcases a feature better / stands-out more than an existing demonstration
-
-# Learn
-- [Arguments](./Arguments/Arguments.md)

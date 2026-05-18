@@ -1,10 +1,8 @@
-# [General](./Home.md)
+# [General](Home)
 
-# [Arguments](./Arguments/Arguments.md)
+# [Arguments](Arguments)
 ## Positional
-- [Description](./Arguments/Individual/Positional/Positional: Description.md)
+- [Description](Description)
 ## Switches
-- [Positionals](./Arguments/Individual/Switch/Switch: Positional.md)
-- [Switches][./Arguments/Individual/Switch/Switch: Switch.md]
-	- [*Positional*](./Arguments/Individual/Switches/Switch: Positional.md)
-	- [*Flag*](./Arguments/Individual/Switches/Switch: Flag.md)
+- [Positionals](Positional)
+- [Flag](Flag)

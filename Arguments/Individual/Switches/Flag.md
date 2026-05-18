@@ -9,4 +9,4 @@ The [*short* flag can be omitted](Short) if it isn't supported. i.e., the `<shor
 If a short flag is unspecified, a red `~` takes its place, indicating that it isn't supported.
 
 > [!NOTE]
-> [The *description*s may be affected by the *Positional* switch](./Switch: Positional.md#Internal-Description-formatting)
+> [The *description*s may be affected by the *Positional* switch](Positional#Internal-Description-formatting)
