@@ -1,0 +1,6 @@
+- **Position**: `1` (first from the left)
+- **Presence**: Required
+- **Syntax**: Plain String (none)
+- **Description**: A brief description of the command (not the project)
+- **Internal Formatting**: The text is colored to be Magenta
+- **Position**: At the top, above everything else. A line is left below it for padding.

@@ -31,4 +31,4 @@ The header can be anything you like, e.g.:
 Don't pass the *Positional* switch if positional arguments aren't accepted.
 
 # Internal *Description* formatting
-Each header matched in the descriptions (*positional* or *switch*) is automatically italicized
+Each header matched in the *description*s (*positional* or *switch*) is automatically italicized
