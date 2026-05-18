@@ -1,0 +1,6 @@
+- **Position**: `2` (second from the left)
+- **Presence**: Optional
+- **Syntax**: Uniform Resource Locator (URL)
+- **Description**: Link to the documentation for the command
+- **Internal Formatting**: `wiki` is hypertext with the link to the documentation. It is colored to be *bright blue*.
+- **Position**: At the bottom, below everything else. A line is left above it for padding.
