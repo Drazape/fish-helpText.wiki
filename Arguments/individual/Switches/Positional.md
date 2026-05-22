@@ -1,3 +1,12 @@
+Arguments recognised by their position
+
+|     Long     | Short | Exclusive |
+| :----------: | :---: | :-------: |
+| `positional` |  `p`  | [Sub-Command](Sub-Command "Different operations from a single command") |
+
+> [!NOTE]
+> The program doesn't stop you from using it with [Sub-Command](Sub-Command "Different operations from a single command"), but there isn't really a use-case to do so
+
 # Types
 There are 4 Types of positional arguments, each having a different syntax used on the header:
 ## Static
@@ -31,4 +40,4 @@ The header can be anything you like, e.g.:
 Don't pass the *Positional* switch if positional arguments aren't accepted.
 
 # Internal *Description* formatting
-Each header matched in the *description*s (*positional* or *switch*) is automatically italicized
+Each header matched in the *description*s is automatically italicized

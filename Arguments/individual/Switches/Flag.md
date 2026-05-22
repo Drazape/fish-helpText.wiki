@@ -1,3 +1,9 @@
+Flags for switches. Optional arguments that modify the behavior.
+
+|  Long  | Short | Exclusive |
+| :----: | :---: | :-------: |
+| `flag` |  `f`  |    None   | 
+
 # Syntax: header
 ## Basic
 The headers convey the *flag*s (*long* and *short*): `<long>:<short>`
